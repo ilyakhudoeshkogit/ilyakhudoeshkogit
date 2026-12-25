@@ -19,6 +19,7 @@ SharePoint / SPFx developer. React, TypeScript, Fluent UI, Microsoft Graph, Azur
 | **PulseBoard** — product analytics dashboard with charts and filters | [demo](https://pulseboard-1aca.apps.grok.bot) | [pulseboard-analytics](https://github.com/ilyakhudoeshkogit/pulseboard-analytics) |
 | **SplitBloom** — shared expenses, several currencies, minimum transfers | [demo](https://splitbloom.apps.grok.bot) | [splitbloom-expenses](https://github.com/ilyakhudoeshkogit/splitbloom-expenses) |
 | **ScopeCraft** — freelance project estimator & technical brief builder (RU/EN, MD/JSON/PDF) | [demo](https://ilyakhudoeshkogit.github.io/scopecraft-estimator/) | [scopecraft-estimator](https://github.com/ilyakhudoeshkogit/scopecraft-estimator) |
+| **SlotBook** — online client booking studio & admin scheduler (RU/EN, .ics/CSV) | [demo](https://ilyakhudoeshkogit.github.io/slotbook-studio/) | [slotbook-studio](https://github.com/ilyakhudoeshkogit/slotbook-studio) |
 
 ## Engineering, QA & desktop
 
